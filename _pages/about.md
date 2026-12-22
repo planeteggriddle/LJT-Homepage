@@ -40,7 +40,7 @@ I am a first-year PhD candidate in the HKUST NLP Group at the Hong Kong Universi
 
 ## Publications
 
-A full list of publications is also available on the [Publications](/publications/) page.
+A full list of publications is also available on the [Publications](publications/) page.
 
 ### 2025
 
